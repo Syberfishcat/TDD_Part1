@@ -81,7 +81,7 @@ function createApp(database) {
   }
 
   function isMonday(date) {
-    return toPlainDate(date).dayOfWeek === 1;
+    return date.dayOfweek ?? toPlainDate(date).dayOfWeek === 1;
   }
 
   function isHoliday(date) {
