@@ -81,8 +81,7 @@ function createApp(database) {
   }
 
   function year(date) { 
-    return date.year; 
-  }
+    return date.year; }
 
   function month(date) { 
     return date.month ?? date.getMonth() + 1;
