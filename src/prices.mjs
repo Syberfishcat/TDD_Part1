@@ -80,6 +80,8 @@ function createApp(database) {
     return date.dayOfWeek ? date : Temporal.PlainDate.from(date.toISOString().slice(0, 10)); 
   }
 
+  function year(date) { return date.year ?? date.getFullYear(); }
+
   function isMonday(date) {
     return (date.dayOfWeek ?? toPlainDate(date).dayOfWeek) === 1;
   }
