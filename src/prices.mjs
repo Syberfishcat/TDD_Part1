@@ -76,8 +76,6 @@ function createApp(database) {
     return reduction;
   }
 
-  function toPlainDate(date) { 
-    return date.dayOfWeek ? date : Temporal.PlainDate.from(date.toISOString().slice(0, 10)); }
 
   function isMonday(date) {
     return date.dayOfWeek === 1;
