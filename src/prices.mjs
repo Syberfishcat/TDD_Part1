@@ -102,7 +102,7 @@ function createApp(database) {
       let holiday = Temporal.PlainDate.from(row.holiday);
       if (
         date &&
-        year(date) === year(holiday) &&
+        date.year === holiday.year &&
         month(date) === month(holiday) &&
         day(date) === day(holiday)
       ) {
