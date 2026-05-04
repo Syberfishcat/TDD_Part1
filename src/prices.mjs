@@ -76,6 +76,8 @@ function createApp(database) {
     return reduction;
   }
 
+  function toPlainDate(date) { return Temporal.PlainDate.from(date.toISOString().slice(0, 10)); }
+
   function isMonday(date) {
     return date.getUTCDay() === 1;
   }
