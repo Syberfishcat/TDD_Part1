@@ -99,7 +99,7 @@ function createApp(database) {
       if (
         date &&
         year(date) === year(holiday) &&
-        date.getMonth() === holiday.getMonth() &&
+        month(date) === month(holiday) &&
         date.getDate() === holiday.getDate()
       ) {
         return true;
