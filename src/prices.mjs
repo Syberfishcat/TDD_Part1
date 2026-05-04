@@ -96,7 +96,7 @@ function createApp(database) {
         date &&
         date.year === holiday.year &&
         date.month === holiday.month &&
-        day(date) === day(holiday)
+        date.day === holiday.day
       ) {
         return true;
       }
