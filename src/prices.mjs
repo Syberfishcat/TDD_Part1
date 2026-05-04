@@ -80,8 +80,6 @@ function createApp(database) {
     return date.dayOfWeek ? date : Temporal.PlainDate.from(date.toISOString().slice(0, 10)); 
   }
 
-  function month(date) { 
-    return date.month ?? date.getMonth() + 1;}
 
   function day(date) {
     return date.day ?? date.getDate();
