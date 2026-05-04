@@ -76,7 +76,6 @@ function createApp(database) {
     return reduction;
   }
 
-
   function isMonday(date) {
     return date.dayOfWeek === 1;
   }
