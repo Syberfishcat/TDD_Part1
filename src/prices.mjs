@@ -88,6 +88,8 @@ function createApp(database) {
     return date.month ?? date.getMonth() 
   }
 
+  
+
   function isMonday(date) {
     return (date.dayOfWeek ?? toPlainDate(date).dayOfWeek) === 1;
   }
